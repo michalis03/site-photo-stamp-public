@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A camera standing on its stamp. -->
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+        android:pathData="M31,36h11l4,-6h16l4,6h11v26h-46z M54,39.5a9,9 0,1 0,0.01 0z" />
+    <path android:fillColor="#15181B" android:fillType="evenOdd"
+        android:pathData="M31,65h46v12h-46z M35,69h13v4h-13z M52,69h21v4h-21z" />
+</vector>
